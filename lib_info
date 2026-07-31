@@ -1,0 +1,15 @@
+Option 1: Library Management System
+ 
+Domain objects: Book, Member, Library
+ 
+Dataclass: Book with title, author, isbn, total_copies
+ 
+Property: Member class with an age property that rejects values under 5 (library membership minimum)
+ 
+ABC: LendingPolicy(ABC) with abstract calculate_fine(days_overdue) — subclasses StudentPolicy (Rs.2/day) and FacultyPolicy (Rs.5/day, but 7 grace days)
+ 
+Composition: Library class that HOLDS a list of Book objects and a list of Member objects (not inherits from either)
+ 
+Magic methods: Library._len_() returns total book count; Library._getitem_(isbn) looks up a book by IS8N;
+ 
+Book. repr () for clean debugging output
